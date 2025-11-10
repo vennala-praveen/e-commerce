@@ -41,7 +41,7 @@ Open index.html in your browser
 Customize content, images, and styles as needed
 
 ✨ Live Demo
-If hosted, include your live demo link here. --> 
+If hosted, include your live demo link here. --> https://e-commerce-rose-pi-29.vercel.app/
 
 🙌 Acknowledgments
 Bootstrap documentation
